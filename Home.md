@@ -25,7 +25,7 @@ By default, PCViz shows the neighborhood of your genes of interest; but when you
 ![http://i.imgur.com/FEsh6zu.gif](http://i.imgur.com/FEsh6zu.gif)
 
 ## Adding cancer-related alteration data to the network ##
-PCViz can retrieve alteration frequencies from a variety of cancer studies via [cBioPortal](cBioPortal)(http://cbioportal.org)'s knowledge-base. When you load a network on PCViz, you can click on the `Context` tab on the right panel and select a cancer study and alteration profile (such as mutations, copy-number alterations or gene expression) that you want to investigate. When you add a cancer study to your context, PCViz will immediately show alteration frequencies for genes in your network. The alteration frequency is represented by the color on each gene:
+PCViz can retrieve alteration frequencies from a variety of cancer studies via [cBioPortal](http://cbioportal.org)'s knowledge-base. When you load a network on PCViz, you can click on the `Context` tab on the right panel and select a cancer study and alteration profile (such as mutations, copy-number alterations or gene expression) that you want to investigate. When you add a cancer study to your context, PCViz will immediately show alteration frequencies for genes in your network. The alteration frequency is represented by the color on each gene:
 
 ![http://i.imgur.com/CCqqB1l.gif](http://i.imgur.com/CCqqB1l.gif)
 
